@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MANASA C G | Portfolio &amp; Bio-data</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+  <div id="scrollProgress" class="scroll-progress"></div>
+
+  <nav>
+    <div class="nav-links">
+      <a class="active" href="index.html">Home</a>
+      <a href="resume.html">Resume</a>
+      <a href="biodata.html">Bio-data</a>
+    </div>
+    <button id="themeToggle" class="theme-btn" title="Switch Theme">🌙 Dark</button>
+  </nav>
+
+  <main class="hero" id="heroSection">
+    <div class="hero-glow" id="heroGlow"></div>
+    <div class="hero-content">
+      <img src="photo.jpg" alt="MANASA C G" class="hero-photo" onerror="this.style.display='none'">
+      <p id="greeting" class="hero-greeting"></p>
+      <h1>Hi, I am MANASA C G</h1>
+      <p class="hero-sub"><span id="typedRole">Computer Science Engineering Student</span><span class="cursor">|</span></p>
+
+      <div class="tags interactive-tags">
+        <span>Python</span><span>Web Development</span><span>MySQL</span>
+        <span>HTML / CSS</span><span>JavaScript</span><span>Tutoring</span>
+      </div>
+
+      <div class="hero-buttons">
+        <a class="btn" href="resume.html">View Resume</a>
+        <a class="btn btn-outline" href="biodata.html">View Bio-data</a>
+        <button class="btn btn-outline open-contact">✉ Contact Me</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Interactive Contact Details Modal -->
+  <div id="contactModal" class="modal-backdrop">
+    <div class="modal-box">
+      <button class="modal-close" id="closeModal">&times;</button>
+      <h2>Contact Details</h2>
+      <p class="modal-sub">Feel free to reach out for internships, projects, or tutoring.</p>
+
+      <div class="contact-card-list">
+        <div class="contact-item">
+          <div>
+            <small>Phone</small>
+            <p><a href="tel:+918618192877">+91 8618192877</a></p>
+          </div>
+          <button class="mini-copy copyable" data-copy="+91 8618192877">Copy</button>
+        </div>
+
+        <div class="contact-item">
+          <div>
+            <small>Email</small>
+            <p><a href="mailto:manasacg82@gmail.com">manasacg82@gmail.com</a></p>
+          </div>
+          <button class="mini-copy copyable" data-copy="manasacg82@gmail.com">Copy</button>
+        </div>
+
+        <div class="contact-item">
+          <div>
+            <small>GitHub</small>
+            <p><a href="https://github.com/manasacg82" target="_blank">github.com/manasacg82</a></p>
+          </div>
+          <button class="mini-copy copyable" data-copy="https://github.com/manasacg82">Copy</button>
+        </div>
+
+        <div class="contact-item">
+          <div>
+            <small>Location</small>
+            <p>Halaguru, Malavalli (T), Mandya (D), Karnataka - 571421</p>
+          </div>
+        </div>
+      </div>
+
+      <button type="button" id="toggleMsgForm" class="btn full-btn" style="margin-top: 14px;">✉ Send a Quick Message</button>
+
+      <form id="contactForm" style="display: none; margin-top: 12px;" novalidate>
+        <label>Your Name</label>
+        <input type="text" id="senderName" placeholder="Enter your name">
+        <small class="error-msg" id="nameErr"></small>
+
+        <label>Your Email</label>
+        <input type="email" id="senderEmail" placeholder="you@example.com">
+        <small class="error-msg" id="emailErr"></small>
+
+        <label>Message</label>
+        <textarea id="senderMsg" rows="3" placeholder="Write your message here..."></textarea>
+        <small class="error-msg" id="msgErr"></small>
+
+        <button type="submit" class="btn full-btn">Send Message</button>
+      </form>
+      <div id="formSuccess" class="form-success"></div>
+    </div>
+  </div>
+  <footer>&copy; <span id="year"></span> MANASA C G | Bangalore Institute of Technology</footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

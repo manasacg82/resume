@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | MANASA C G</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a class="active" href="resume.html">Resume</a>
+      <a href="biodata.html">Bio-data</a>
+    </div>
+    <button id="themeToggle" class="theme-btn" title="Switch Theme">🌙 Dark</button>
+  </nav>
+
+  <div class="container">
+    <div class="page-header">
+      <div>
+        <h1>MANASA C G</h1>
+        <p class="subtitle"><b>Computer Science &amp; Engineering Student</b></p>
+        <p class="contact-line">
+          Address: Halaguru, Malavalli (T), Mandya (D), Karnataka - 571421<br>
+          Phone: <span class="copyable" data-copy="+91 8618192877" title="Click to copy">+91 8618192877 📋</span><br>
+          Email: <a href="mailto:manasacg82@gmail.com">manasacg82@gmail.com</a>
+          <button class="mini-copy copyable" data-copy="manasacg82@gmail.com" title="Copy email">Copy</button><br>
+          GitHub: <a href="https://github.com/manasacg82" target="_blank">github.com/manasacg82</a>
+        </p>
+      </div>
+      <img src="photo.jpg" alt="MANASA C G" class="page-photo" onerror="this.style.display='none'">
+    </div>
+
+    <div class="toolbar">
+      <div class="toolbar-buttons">
+        <a class="btn" href="MANASA_C_G_resume.pdf" download>Download PDF</a>
+        <button class="btn" onclick="window.print()">Print</button>
+        <button class="btn" id="expandAll">Expand All</button>
+        <button class="btn" id="collapseAll">Collapse All</button>
+      </div>
+      <input type="text" id="resumeSearch" class="search-box" placeholder="🔍 Filter skills, certifications, education...">
+    </div>
+    <p id="searchStatus" class="search-status"></p>
+
+    <div class="resume-block">
+      <h2 class="toggle">Objective <span class="arrow">▾</span></h2>
+      <div class="section">
+        <p>Computer Science &amp; Engineering undergraduate with a strong diploma foundation seeking opportunities to apply programming, database, and problem-solving skills in real-world projects and public-sector preparation.</p>
+      </div>
+    </div>
+
+    <div class="resume-block">
+      <h2 class="toggle">Education <span class="arrow">▾</span></h2>
+      <div class="section">
+        <table>
+          <tr><th>Qualification</th><th>Institution</th><th>Batch</th><th>CGPA / %</th></tr>
+          <tr><td>B.E. Computer Science Engineering</td><td>Bangalore Institute of Technology, VTU</td><td>2025 - 2028</td><td>Pursuing</td></tr>
+          <tr><td>Diploma in Computer Science and Engineering</td><td>Government Polytechnic Channapatna</td><td>2022 - 2025</td><td>8.77 CGPA</td></tr>
+          <tr><td>Secondary School Leaving Certificate (SSLC)</td><td>Government High School Maragawdanahalli</td><td>-</td><td>92.64%</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="resume-block">
+      <h2 class="toggle">Skills <span class="arrow">▾</span></h2>
+      <div class="section tags interactive-tags">
+        <span>Python programming</span>
+        <span>Web Development</span>
+        <span>MySQL</span>
+        <span>Data entry</span>
+        <span>Tutoring</span>
+      </div>
+    </div>
+
+    <div class="resume-block">
+      <h2 class="toggle">Certifications <span class="arrow">▾</span></h2>
+      <div class="section">
+        <ul>
+          <li>Add your certifications here</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="resume-block">
+      <h2 class="toggle">Languages <span class="arrow">▾</span></h2>
+      <div class="section tags">
+        <span>Kannada</span><span>English</span>
+      </div>
+    </div>
+
+    <div class="resume-block">
+      <h2 class="toggle">Hobbies <span class="arrow">▾</span></h2>
+      <div class="section tags">
+        <span>Music</span><span>Travel</span><span>Reading</span>
+      </div>
+    </div>
+  </div>
+
+  <button id="backToTop" class="back-to-top" title="Back to Top">↑</button>
+  <div id="toast" class="toast"></div>
+
+  <footer>&copy; <span id="year"></span> MANASA C G | Bangalore Institute of Technology</footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
